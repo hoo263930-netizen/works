@@ -1,0 +1,5 @@
+# 組み立ての材料は公開しない（2026年11月6日）
+/_src/*  /  302
+/_build.py  /  302
+# 前の住所の zip は新しい住所へ
+/haifu/banso/banso-0.9.zip  /dougu/banso/banso-0.9.zip  301

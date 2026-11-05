@@ -3,17 +3,76 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>このページは移りました｜遊べるお寺プロジェクト</title>
-  <meta name="robots" content="noindex">
-  <link rel="canonical" href="https://asoberu-otera.pages.dev/contact/">
-  <meta http-equiv="refresh" content="0; url=https://asoberu-otera.pages.dev/contact/">
-  <script>location.replace("https://asoberu-otera.pages.dev/contact/");</script>
-  <!-- 2026-10-24：works の中身は、遊べるお寺プロジェクトのホームページ（https://asoberu-otera.pages.dev/）へ移した（HPは1つにする・こーせん）。
-       前の住所を案内した名刺・チラシ・公式LINEから来た人を、自動で移す。元の中身はgitの履歴にある。 -->
-  <style>body{font-family:sans-serif;padding:40px 20px;line-height:1.8;color:#1f2a30}a{color:#2f6f5e}</style>
+  <script>/* 古い住所（github.io/works）で開かれたら、今の住所の同じページへ移す */if(/\.github\.io$/.test(location.hostname)){location.replace("https://asoberu-otera-works.pages.dev"+location.pathname.replace(/^\/works/,"")+location.search+location.hash);}</script>
+  <title>お問い合わせ｜遊べるお寺プロジェクト｜全国</title>
+  <link rel="canonical" href="https://asoberu-otera-works.pages.dev/contact/">
+  <meta name="description" content="遊べるお寺プロジェクト｜全国へのお問い合わせ。研修・講演・講習などのご依頼はこちらから。">
+  <meta property="og:title" content="お問い合わせ｜遊べるお寺プロジェクト｜全国">
+  <meta property="og:description" content="遊べるお寺プロジェクト｜全国へのお問い合わせ。研修・講演・講習などのご依頼はこちらから。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://asoberu-otera-works.pages.dev/contact/">
+  <meta property="og:image" content="https://asoberu-otera-works.pages.dev/images/request/mahjong-lesson.jpg">
+  <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-  <p>このページは、遊べるお寺プロジェクトのホームページに移りました。</p>
-  <p><a href="https://asoberu-otera.pages.dev/contact/">お問い合わせ はこちら</a></p>
+<div class="draftbar"><div class="wrap">公開していません（2026年11月6日の手元の版）。<span class="tag">黄色い札</span>は、公開の前に決めるところです。</div></div>
+<div class="topbar"><div class="wrap">
+  <div class="switch" role="group" aria-label="サイトの切りかえ"><span>全国</span><a href="https://asoberu-otera.pages.dev/">高島</a></div>
+</div></div>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="/"><b>遊べるお寺プロジェクト｜全国</b><small>町で小さな会をひらく、やり方と道具</small></a>
+  <nav class="nav" aria-label="メニュー">
+      <a href="/dougu/">やり方と道具</a>
+      <a href="/machi/">各地の会</a>
+      <a href="/manabu/">学ぶ・相談</a>
+      <a href="/irai/" aria-current="page">ご依頼</a>
+      <a href="/ouen/">応援・本</a>
+      <a href="/about/">こーせん</a>
+      <a class="cta" href="/line?from=zenkoku" target="_blank" rel="noopener">LINEで聞く</a>
+  </nav>
+</div></header>
+<main>
+<div class="page-head"><div class="wrap">
+  <p class="eyebrow"><a href="/irai/">ご依頼</a>｜お問い合わせ</p>
+  <h1>お問い合わせ</h1>
+  <p>日にちや内容が決まっていなくても大丈夫です。候補の日、場所、人数、ご予算（決まっていれば）を教えていただけると、話が早く進みます。</p>
+</div></div>
+
+<div class="wrap">
+  <div class="block">
+    <form class="form" action="https://formspree.io/f/mrbybkoe" method="POST">
+      <div><label for="name">お名前・団体名</label><input type="text" id="name" name="name" required></div>
+      <div><label for="email">メールアドレス</label><input type="email" id="email" name="email" required></div>
+      <div><label for="subject">件名</label><input type="text" id="subject" name="subject" placeholder="例：講習について"></div>
+      <div><label for="message">内容</label><textarea id="message" name="message" required placeholder="例：〇月ごろに公民館で、職員向けの研修を考えています。対象は○人くらいです。"></textarea></div>
+      <input type="hidden" name="_subject" value="全国版のサイトからのお問い合わせ">
+      <input type="hidden" name="_next" value="https://asoberu-otera-works.pages.dev/contact/thanks/">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+      <button type="submit">送る</button>
+    </form>
+    <p class="note">メール（<a href="mailto:hoo263930@gmail.com">hoo263930@gmail.com</a>）でも受け付けています。個人の方の個別相談は、<a href="/manabu/#soudan">相談のページ</a>からお申し込みください。高島の会のお問い合わせは、<a href="https://asoberu-otera.pages.dev/contact/">高島のサイト</a>へ。</p>
+  </div>
+</div>
+<div style="height:48px"></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <ul>
+    <li><a href="/dougu/">やり方と道具</a></li>
+    <li><a href="/machi/">各地の会</a></li>
+    <li><a href="/manabu/">学ぶ・相談</a></li>
+    <li><a href="/irai/">ご依頼</a></li>
+    <li><a href="/ouen/">応援・本</a></li>
+    <li><a href="/about/">こーせん</a></li>
+    <li><a href="/results/">実績</a></li>
+    <li><a href="/contact/">お問い合わせ</a></li>
+  </ul>
+  <ul>
+    <li><a href="https://kosen3.substack.com/" target="_blank" rel="noopener">Substack</a></li>
+    <li><a href="https://note.com/loyal_dill1011" target="_blank" rel="noopener">note</a></li>
+    <li><a href="https://www.youtube.com/@KosenCH" target="_blank" rel="noopener">YouTube</a></li>
+    <li><a href="https://asoberu-otera.pages.dev/">高島のサイト</a></li>
+  </ul>
+  <p class="copy">© 2026 遊べるお寺プロジェクト</p>
+</div></footer>
 </body>
 </html>
