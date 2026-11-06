@@ -22,6 +22,7 @@ LINKS = {
     "SHOP": "",                                   # STORESの住所（お店を開けたら入れる。空のあいだはボタンが「準備中」）
     "FORM_SOUDAN": "https://forms.gle/dgeZapgDKke5YiAk6",   # 個別相談のフォーム
     "FORM_OBOUSAN": "https://forms.gle/tbbjNfi5PgkwRNdHA",  # お坊さんへの相談（無料・匿名）のフォーム
+    "KOE": TAKASHIMA + "takashimahjong/koe/",     # たかしまーじゃんの感想の入口。紙のQRと同じ住所（受け皿を変えるときは今のHPのこのページを直す）
 }
 
 NAV = [("dougu/", "やり方と道具"), ("machi/", "各地の会"), ("manabu/", "学ぶ・相談"),
