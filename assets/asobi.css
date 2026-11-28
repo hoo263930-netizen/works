@@ -596,3 +596,71 @@ main > #uketoru .receive > div:last-child::after{ display:block; content:""; pos
   .news a > span{ grid-column:1; }
   .news a::after{ grid-column:2; grid-row:1 / span 2; align-self:center; margin-top:0; }
 }
+
+/* ===== 11/28 雲（重いの255・チャット＝11/28夜・「11/28 外出用③」から渡された、絵と雲のチャット（Fable））=====
+   本人「この雲も見切れてるの直してほしいし、もうちょっといくつかちりばめてほしい」。
+   前の雲（cloud.png）は、絵そのものが上・下・右でまっすぐ切れていた（名刺の裏から小さく切り出したもの。上は名刺の端で平ら）うえ、白い箱のうしろに下半分がかくれる置き方だった。
+   今：名刺の裏の雲を、切れていない形に起こし直した2枚（cloud-a.png＝頭が右／cloud-b.png＝左右を返したもの・720×281）を、空の見えるところにだけ置く。
+   字・ボタン・写真・キャラ・白い箱に重ねない。画面の端でも切らない。大きさと向きを少しずつ変える。
+   この段を消せば、前の雲（箱の右上のうしろから出る1つ）に戻る。作った道具＝点検の道具/kumo_tsukuru.py */
+.hero::before{ display:none; }   /* 前の雲は出さない（下で、置き場所ごとに出し直す） */
+
+/* 1 上の帯（.hero のあるページ＝トップとご依頼）：ロゴの右の空に大きい雲。広い画面（1040px〜）は少し上に上げて、メニューの右にも小さい雲
+   （狭い画面で上げると、右上の「全国｜高島」に重なるので、上げるのは1040pxから） */
+@media (min-width:761px){
+  body:has(.hero) .hdr-wrap::before{ content:""; position:absolute; inset:0; pointer-events:none;
+    background:url(/images/asobi/cloud-a.png) no-repeat calc(50% + 170px) 4px / 190px auto; }
+}
+@media (min-width:1040px){
+  body:has(.hero) .hdr-wrap::before{ inset:-36px 0 0 0; background:
+    url(/images/asobi/cloud-a.png) no-repeat calc(50% + 230px) 12px / 218px auto,
+    url(/images/asobi/cloud-b.png) no-repeat calc(50% + min(440px, 50% - 16px)) 134px / 120px auto; }
+}
+/* 2 スマホ：メニューと最初の箱のあいだを雲の分だけ空けて、右に雲、左に小さい雲 */
+@media (max-width:760px){
+  .hero{ padding-top:48px; }
+  .hero::before{ display:block; left:0; right:0; top:-10px; width:auto; height:52px;
+    background:url(/images/asobi/cloud-a.png) no-repeat right 16px top 0 / 112px auto,
+               url(/images/asobi/cloud-b.png) no-repeat left 26px bottom 0 / 62px auto; }
+}
+/* 3 段のあいだ（トップだけ・1280pxより狭い画面）：入口の上の左、お知らせの上の右。あいだを雲の分だけ空ける */
+@media (max-width:1279px){
+  main > #iriguchi, main > #news{ position:relative; padding-top:78px; }
+  main > #iriguchi::before, main > #news::before{ content:""; position:absolute; top:12px; width:150px; aspect-ratio:720/281; background:url(/images/asobi/cloud-a.png) no-repeat center/contain; pointer-events:none; }
+  main > #iriguchi::before{ left:7%; }
+  main > #news::before{ right:8%; top:16px; width:132px; background-image:url(/images/asobi/cloud-b.png); }
+}
+@media (max-width:760px){
+  main > #iriguchi, main > #news{ padding-top:60px; }
+  main > #iriguchi::before{ left:22px; top:10px; width:108px; }
+  main > #news::before{ right:26px; top:14px; width:94px; }
+}
+/* 4 広い画面（1280px〜・トップだけ）：白い箱の左右の空に小さい雲を4つ（左・右・左・右）。空の幅に合わせて大きさが変わる */
+@media (min-width:1280px){
+  main:has(#torikumi) > .section.whom, main > #torikumi, main > #news{ position:relative; }
+  main:has(#torikumi) > .hero::before, main:has(#torikumi) > .section.whom::before, main > #torikumi::before, main > #news::before{
+    content:""; display:block; position:absolute; pointer-events:none;
+    --m:calc((100% - var(--maxw) + 40px) / 2); --cw:clamp(88px, calc(var(--m) - 40px), 190px);
+    width:var(--cw); height:auto; aspect-ratio:720/281; background:url(/images/asobi/cloud-b.png) no-repeat center/contain; }
+  main:has(#torikumi) > .hero::before{ left:calc((var(--m) - var(--cw)) / 2); right:auto; top:300px; }
+  main:has(#torikumi) > .section.whom::before{ right:calc((var(--m) - var(--cw)) / 2); top:120px; background-image:url(/images/asobi/cloud-a.png); }
+  main > #torikumi::before{ left:calc((var(--m) - var(--cw)) / 2); top:36%; background-image:url(/images/asobi/cloud-a.png); }
+  main > #news::before{ right:calc((var(--m) - var(--cw)) / 2); top:44%; }
+}
+/* 5 黄色い段（受け取る）の丘の上の空に1つ（トップだけ）。あいだを雲の分だけ空ける */
+main > #uketoru{ position:relative; margin-top:66px; }
+main > #uketoru::before{ content:""; position:absolute; left:max(18px, calc(50% - 500px)); top:-70px; width:150px; aspect-ratio:720/281; background:url(/images/asobi/cloud-a.png) no-repeat center/contain; pointer-events:none; }
+@media (max-width:760px){
+  main > #uketoru{ margin-top:54px; }
+  main > #uketoru::before{ left:18px; top:-56px; width:104px; }
+}
+
+/* ===== 11/28 最初の画面のブッダの絵を描き直した（重いの254・チャット＝11/28夜・「11/28 外出用③」から渡された、絵と雲のチャット（Fable））=====
+   本人「これの頭身がおかしいから直してほしい」。前の絵（11/20）は、頭が全体の約6割で体がとても小さかった（約1.6頭身）。
+   今：10/18に通った立ち絵（ブッダ_正面立ち_手を振る・約2.1頭身）を土台に、両手を広げたポーズで描き直した絵（sec-hero-buddha.png を同じ名前で入れかえ）。
+   体が長くなった分、顔の大きさが前と同じくらいに見えるように、置く箱を少し高くした。前の絵と大きさは 控え_絵と雲の前（2026年11月28日）/ に */
+main:has(#torikumi) .hero .grid::after{ width:160px; height:200px; right:-22px; bottom:-28px; }
+@media (min-width:1280px){ main:has(#torikumi) .hero .grid::after{ right:-38px; } }   /* 左右の空が広い画面は、写真の角にかかりすぎないように少し右へ */
+@media (max-width:760px){
+  main:has(#torikumi) .hero .grid::after{ width:98px; height:122px; right:-6px; bottom:-14px; }
+}
