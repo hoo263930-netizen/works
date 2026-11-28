@@ -664,3 +664,13 @@ main:has(#torikumi) .hero .grid::after{ width:160px; height:200px; right:-22px; 
 @media (max-width:760px){
   main:has(#torikumi) .hero .grid::after{ width:98px; height:122px; right:-6px; bottom:-14px; }
 }
+
+/* ===== 11/28 タブレットくらいの幅（761〜1095px）で、ページが横にはみ出すのを直した（本人「直して」・チャット＝11/28夜・「11/28 外出用③」から渡された、絵と雲のチャット（Fable））=====
+   白い箱が画面いっぱいになる幅で、最初の箱のブッダの絵が箱の右へ出て、ページが横に動いていた（トップ19px・ご依頼11px。11/20より前から）。
+   → 箱の左右の空が狭いあいだは、絵を内側へ寄せる＝絵の右端は、画面の端から9px内側。空が広くなったら、今までどおり（トップ right:-22px・ご依頼 right:-14px）。
+   式の中の 100% は白い箱の幅・100vw は画面の幅。スクロールの帯（約17px）のあるパソコンでも、はみ出さない。
+   この段を消せば、前の形に戻る。 */
+@media (min-width:761px) and (max-width:1279px){
+  .hero .grid::after{ right:max(-14px, calc(9px + (100% - 100vw) / 2)); }
+  main:has(#torikumi) .hero .grid::after{ right:max(-22px, calc(9px + (100% - 100vw) / 2)); }
+}
