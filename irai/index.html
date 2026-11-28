@@ -13,38 +13,56 @@
   <meta property="og:url" content="https://asoberu-otera-works.pages.dev/irai/">
   <meta property="og:image" content="https://asoberu-otera-works.pages.dev/images/request/mahjong-lesson.jpg">
   <link rel="stylesheet" href="/assets/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
+  <link rel="stylesheet" href="/assets/asobi.css">
 </head>
 <body>
-<div class="draftbar"><div class="wrap">公開していません（2026年11月6日の手元の版）。<span class="tag">黄色い札</span>は、公開の前に決めるところです。</div></div>
 <div class="topbar"><div class="wrap">
   <div class="switch" role="group" aria-label="サイトの切りかえ"><span>全国</span><a href="https://asoberu-otera.pages.dev/">高島</a></div>
 </div></div>
+<div class="hdr-wrap">
 <header class="site-header"><div class="wrap">
-  <a class="logo" href="/"><b>遊べるお寺プロジェクト｜全国</b><small>町で小さな会をひらく、やり方と道具</small></a>
+  <a class="logo" href="/"><img src="/images/asobi/logo.png" alt="遊べるお寺プロジェクト　遊びでつながり、豊かに学ぶ" width="680" height="140"><span class="zenkoku">全国</span></a>
   <nav class="nav" aria-label="メニュー">
-      <a href="/dougu/">やり方と道具</a>
-      <a href="/machi/">各地の会</a>
+      <a href="/toha/">遊べるお寺とは</a>
+      <a href="/#torikumi">取り組み</a>
       <a href="/manabu/">学ぶ・相談</a>
       <a href="/irai/" aria-current="page">ご依頼</a>
-      <a href="/ouen/">応援・本</a>
-      <a href="/about/">こーせん</a>
-      <a class="cta" href="/line?from=zenkoku" target="_blank" rel="noopener">LINEで聞く</a>
+      <a href="/ouen/">応援する</a>
+      <a href="/#news">お知らせ</a>
+      <a class="cta dark" href="/contact/">お問い合わせ</a>
+      <a class="cta sanka" href="/#sanka" aria-controls="sanka-panel" aria-expanded="false">参加する</a>
   </nav>
-</div></header>
+</div>
+<div class="sanka-panel" id="sanka-panel" hidden><div class="wrap">
+  <p class="sp-head"><b>遊べるお寺プロジェクトに参加する</b><button type="button" class="sp-close" aria-label="閉じる">×</button></p>
+  <div class="sp-grid">
+    <a href="/manabu/#bukkyo"><img src="/images/asobi/chara-jizo.png" alt="" width="56" height="56"><span class="for">まず体感してみたい方向け</span><b>会に来てみる</b><span class="go" aria-hidden="true">→</span></a>
+    <a href="/manabu/#kouza"><img src="/images/asobi/chara-hotei.png" alt="" width="56" height="56"><span class="for">順番に学びたい方向け</span><b>学ぶ</b><span class="go" aria-hidden="true">→</span></a>
+    <a href="/dougu/"><img src="/images/asobi/chara-kioni.png" alt="" width="56" height="56"><span class="for">まず手を動かしたい方向け</span><b>自分の町で開く</b><span class="go" aria-hidden="true">→</span></a>
+    <a href="/ouen/"><img src="/images/asobi/chara-benzaiten.png" alt="" width="56" height="56"><span class="for">続けて応援したい方向け</span><b>応援する</b><span class="go" aria-hidden="true">→</span></a>
+  </div>
+</div></div>
+</header>
+</div>
 <main>
+<nav class="crumb" aria-label="現在地"><div class="wrap"><a href="/">トップ</a><span aria-hidden="true">›</span><span aria-current="page">ご依頼（団体・施設の方へ）</span></div></nav>
 <div class="hero"><div class="wrap"><div class="grid">
   <div>
     <p class="eyebrow">団体・施設の方へ｜5　頼む</p>
     <h1><span class="nb">人が集まらない。</span><span class="nb">担い手がいない。</span><span class="nb">毎年、同じ企画になる。</span></h1>
     <p class="step1">社協・市・公民館・サロン・施設の方へ。どれか1つでも当てはまれば、そのままご連絡ください。内容も日にちも決まっていなくて大丈夫です。お問い合わせは無料です。</p>
-    <div class="btns"><a class="btn primary" href="/contact/">お問い合わせフォーム</a></div>
+    <div class="btns"><a class="btn primary" href="#form">相談する（フォームへ）</a></div>
     <p class="aside">地域の担い手の方が、自分たちで続けられる形までお手伝いします。</p>
   </div>
   <figure><img src="/images/request/seminar-lecture.jpg" alt="講座の様子" width="1200" height="900"></figure>
 </div></div></div>
 
 <div class="wrap">
-  <div class="block">
+  <div class="jump toc" aria-label="このページの中"><a href="#komari">お困りごと</a><a href="#ws">頼めること</a><a href="#jisseki">実績</a><a href="#nagare">流れ</a><a href="#faq">よくある質問</a><a href="#form">相談する</a></div>
+  <div class="block" id="komari">
     <h2>お困りごとから</h2>
     <ul class="pain">
       <li><b>講座や行事を開いても、人が集まらない</b><a href="#ws">場づくりワークショップ →</a></li>
@@ -58,54 +76,80 @@
 
   <div class="block" id="ws">
     <h2>1回で頼める｜場づくりワークショップ</h2>
-    <p>「集まっても、話がはずまない」「毎年、同じ出し物になる」。そんなときに。高島の会で使っている遊びと対話の道具を持って伺い、一緒に体験します。終わったあとは、みなさんだけで回せるように、使い方をお渡しします。道具とルールの紙は、<a href="/dougu/">無料で置いています</a>。</p>
-    <p><b>たとえば</b>：たかしまーじゃん体験／ことばみくじの対話／おしゃべりおみくじ／付箋で話す会</p>
+    <div class="split">
+      <figure><img src="/images/results/sc-plaza.jpg" alt="子ども教室で、みんなで遊んでいる様子" loading="lazy"></figure>
+      <div><p>「集まっても、話がはずまない」「毎年、同じ出し物になる」。そんなときに。高島の会で使っている遊びと対話の道具を持って伺い、一緒に体験します。終わったあとは、みなさんだけで回せるように、使い方をお渡しします。道具とルールの紙は、<a href="/dougu/">無料で置いています</a>。</p>
+    <p><b>たとえば</b>：たかしまーじゃん体験／ことばみくじの対話／おしゃべりおみくじ／付箋で話す会</p></div>
+    </div>
+    <div class="price-wrap"><table class="price">
+      <tr><th>場づくりワークショップ</th><td><b>1回 20,000円から</b>（高島市外は交通費）</td></tr>
+    </table></div>
   </div>
 
   <div class="block" id="koshu">
     <h2>たかしまーじゃんの講習（回す人を育てる）</h2>
-    <h3>こんなところへ</h3>
+    <div class="split flip">
+      <figure><img src="/images/request/mahjong-play.jpg" alt="麻雀卓を囲んで、遊び方を教えている様子" loading="lazy"></figure>
+      <div><h3>こんなところへ</h3>
     <ul>
       <li>サロンや老人クラブで麻雀を取り入れたいが、教えられる人がいない</li>
       <li>職員や世話役に、2〜3時間で「自分の場所で回せる」ところまで身につけてほしい</li>
       <li>介護予防や通いの場の予算で、1回の講習として頼みたい</li>
-    </ul>
+    </ul></div>
+    </div>
     <h3>講習でできること</h3>
     <p>前半はたかしまーじゃんで遊びます。初級は役がないので、麻雀を知らない方も遊べます。後半は、教えるコツと、自分の場所で開く段取りです。終わると、その日から回せます。</p>
     <p>渡すもの：ルールの紙・読み方表・あがり方の例（厚紙のセット）・教える人向けハンドブック。紙は、そのあともだれでも<a href="/takashimahjong/#rules">無料でダウンロード</a>できます。</p>
     <div class="price-wrap"><table class="price">
-      <tr><th>組織からのご依頼</th><td><b>1回 30,000円前後</b>（2〜3時間・高島市内。市外は交通費）</td></tr>
-      <tr><th>個人で受けたい方</th><td><b>1人 5,000円</b>（こーせんが開く回に。日程は全国版の公式LINEでお知らせします）</td></tr>
+      <tr><th>組織からのご依頼</th><td><b>1回 30,000円から</b>（2〜3時間・高島市内。市外は交通費）</td></tr>
+      <tr><th>個人で受けたい方</th><td><b>1人 5,000円</b>（こーせんが開く回に。日程は、このサイトの<a href="/#news">お知らせ</a>に載せます）</td></tr>
       <tr><th>サロンや自治会に遊びに行く出前</th><td><b>5,000円から</b>。印刷した資料が要るときは、資料代を別にいただきます。</td></tr>
     </table></div>
   </div>
 
   <div class="block" id="chiraoki">
     <h2>チラ置きを、立てるところまで</h2>
-    <p>社協・市・公民館で「<a href="/dougu/#chiraoki">チラ置き</a>」を立てたい場合、初期設定と、管理する方への講習（1回）をお受けします。費用は、内容をうかがってからお伝えします。そのあとの管理は、そちらで行う形です。チラシの画像やデザインまで頼みたい場合は、別にお見積もりします。</p>
+    <div class="split">
+      <figure><img src="/images/dougu/chiraoki.jpg" alt="チラ置きのチラシ" class="contain" loading="lazy"></figure>
+      <div><p>社協・市・公民館で「<a href="/dougu/#chiraoki">チラ置き</a>」を立てたい場合、初期設定と、管理する方への講習（1回）をお受けします。そのあとの管理は、そちらで行う形です。チラシの画像やデザインまで頼みたい場合は、別にお見積もりします。</p></div>
+    </div>
+    <div class="price-wrap"><table class="price">
+      <tr><th>チラ置きを立てる</th><td><b>50,000円から</b>（初期設定と、管理する方への講習1回。高島市外は交通費）</td></tr>
+    </table></div>
   </div>
 
   <div class="block" id="kenshu">
     <h2>研修・講演・出張</h2>
-    <div class="cards two">
-      <div class="card"><div class="body"><span class="kind">職員・世話役・ボランティアの方へ</span><h3>研修</h3><p>担い手の方が、自分たちで続けられるようにするための研修です。地域活動のはじめ方・チラシ作り・公式LINEの使い方など。1回2時間で組むことが多いです。</p></div></div>
-      <div class="card" id="koen"><div class="body"><span class="kind">フォーラム・大会で</span><h3>講演</h3><p>大きく始めず、一人でも回せる大きさで始めて、続ける話。高島の会の実例から。</p></div></div>
-      <div class="card"><div class="body"><span class="kind">滋賀県内と、その近く</span><h3>出張して、場をひらく</h3><p>健康麻雀（会・大会・初めての方の講座）、座禅・写経・仏教カフェ、子どもの遊び。卓と牌、座蒲や鐘を持って伺います。</p></div></div>
+    <div class="cards pics">
+      <div class="card"><img src="/images/request/kouza-work.jpg" alt="講座で、参加した方がパソコンで作業している様子" loading="lazy"><div class="body"><span class="kind">職員・世話役・ボランティアの方へ</span><h3>研修</h3><p>担い手の方が、自分たちで続けられるようにするための研修です。地域活動のはじめ方・チラシ作り・公式LINEの使い方など。1回2時間で組むことが多いです。</p></div></div>
+      <div class="card" id="koen"><img src="/images/manabu/kouza-hanasu.jpg" alt="講座で、こーせんが話している様子" loading="lazy"><div class="body"><span class="kind">フォーラム・大会で</span><h3>講演</h3><p>大きく始めず、一人でも回せる大きさで始めて、続ける話。高島の会の実例から。</p></div></div>
+      <div class="card"><img src="/images/results/mahjong-taikai.jpg" alt="広い部屋で、たくさんの卓を囲む健康麻雀の会" loading="lazy"><div class="body"><span class="kind">滋賀県内と、その近く</span><h3>出張して、場をひらく</h3><p>健康麻雀（会・大会・初めての方の講座）、座禅・写経・仏教カフェ、子どもの遊び。卓と牌、座蒲や鐘を持って伺います。</p></div></div>
     </div>
     <h3>料金</h3>
-    <p>研修・講演・場づくりワークショップ・出張の料金は、内容をうかがってからお伝えします。行政・学校・団体で講師料の規定がある場合は、その規定に合わせて内容を調整します。</p>
+    <div class="price-wrap"><table class="price">
+      <tr><th>研修（2時間）</th><td><b>1回 30,000円から</b></td></tr>
+      <tr><th>講演（60〜90分）</th><td><b>1回 30,000円から</b></td></tr>
+      <tr><th>出張して、場をひらく</th><td><b>1回 10,000円から</b>（卓をたくさん運ぶ大会などは、別にお見積もりします）</td></tr>
+    </table></div>
+    <p>高島市外は、どれも交通費を別にいただきます。行政・学校・団体で講師料の規定がある場合は、その規定に合わせて内容を調整します。</p>
   </div>
 
   <div class="block">
     <h2>これまでにご一緒した先</h2>
     <ul class="chips">
-      <li>市役所</li><li>公民館</li><li>学童</li><li>子ども教室</li><li>多文化共生の団体</li><li>地域の団体</li><li>青年団</li><li>ホテル</li><li>カフェ</li>
+      <li>市役所</li><li>公民館</li><li>市の施設</li><li>学童</li><li>子ども教室</li><li>多文化共生の団体</li><li>地域の団体</li><li>青年団</li><li>ホテル</li><li>カフェ</li>
     </ul>
     <p class="note">お名前を出すのは、相手の方のOKのあとにします。</p>
   </div>
 
-  <div class="block">
+  <div class="block" id="jisseki">
     <h2>実績</h2>
+    <div class="counts">
+      <div><span>頼まれて・一緒に</span><b>8<small>件</small></b><p>市の施設と共催の健康麻雀講座／公民館の健康麻雀講座／市と共催の謎解き など</p></div>
+      <div><span>続けている会</span><b>9<small>つ</small></b><p>健康麻雀会／仏教カフェ／写経会／ボードゲーム会 など</p></div>
+      <div><span>出店・お手伝い</span><b>4<small>件</small></b><p>フェスタのブース／夏祭り／お化け屋敷のお手伝い など</p></div>
+    </div>
+    <p class="note">数は、<a href="/results/">実績のページ</a>に載せている分です（2026年11月）。</p>
     <div class="cards">
       <div class="card"><img src="/images/request/mahjong-lesson.jpg" alt="公民館の健康麻雀講座" loading="lazy"><div class="body"><span class="kind">健康麻雀｜2026年7〜9月</span><h3>公民館の健康麻雀講座（全5回）</h3><p>市の広報での募集に、定員8名のところ40名以上の申し込み。12名・3卓に広げて開き、いまは月2回の講座に。</p></div></div>
       <div class="card"><img src="/images/results/nazotoki-kominkan.jpg" alt="公民館での謎解き" loading="lazy"><div class="body"><span class="kind">謎解き｜2026年2月</span><h3>公民館の、子ども向け謎解き</h3><p>市と共催。定員30名に29名。中学生のボランティア8名と一緒に運営しました。</p></div></div>
@@ -114,11 +158,6 @@
     <p class="more"><a href="/results/">実績の一覧を見る →</a>　<a href="/machi/takashima/">高島の会の事例集を見る →</a></p>
   </div>
 
-  
-  <div class="block">
-    <h2>頼んだ方の声</h2>
-    <div class="draft-block"><b>ここに、頼んだ方の声を載せます。</b>相手の方のOKが取れたものだけ。1件もない間は、このかたまりは公開の形に出ません。<span class="tag">相手の方のOKのあと</span></div>
-  </div>
   
 
   <div class="block">
@@ -137,18 +176,19 @@
     </div>
   </div>
 
-  <div class="block">
+  <div class="block" id="nagare">
     <h2>ご依頼の流れ</h2>
-    <ol class="flow">
+    <ol class="flowfig" style="--n:5">
       <li><b>フォームから一言</b><span>「こういうことはできますか」の段階で大丈夫です。お返事は3日以内。</span></li>
       <li><b>オンラインでうかがう</b><span>目的・対象の方・会場・時期をうかがいます。</span></li>
       <li><b>ご提案と費用</b><span>できる形と費用をお伝えします。合わないと思ったときは、そうお伝えします。</span></li>
       <li><b>当日</b><span>道具を持って伺い、進行まで引き受けます。</span></li>
       <li><b>そのあと</b><span>私がずっと張りつく形ではなく、みなさんで回せる形でお渡しします。</span></li>
     </ol>
+    <div class="flow-ex"><span class="ex-head">たとえば、こんなご相談をいただいています</span><span class="ex"><i>職員向けの研修を考えているが、何から決めればいいか分からない</i><i>サロンで麻雀を始めたいが、教えられる人がいない</i></span><a class="ex-go" href="#form">フォームから相談する ↓</a></div>
   </div>
 
-  <div class="block faq">
+  <div class="block faq" id="faq">
     <h2>よくある質問</h2>
     <details><summary>まだ内容が決まっていなくても、問い合わせできますか？</summary><p>できます。目的、対象の方、会場、時期をうかがって、お受けできる形と費用をお伝えします。お問い合わせは無料です。</p></details>
     <details><summary>予算が限られています。</summary><p>時間を短くする、今ある内容を使う、準備物をそちらでご用意いただくなど、条件に合わせて組み直します。</p></details>
@@ -156,32 +196,116 @@
     <details><summary>宗派は関係ありますか？</summary><p>宗派は問いません。自治会・サロン・施設・お寺、どこでも同じようにお受けしています。</p></details>
     <p class="note">高島のお店の方へ：公式LINE・ホームページは、会ってその場で作ります。<a href="https://asoberu-otera.pages.dev/request.html#tsukuru">くわしくは高島のサイトへ</a></p>
   </div>
+
+  <div class="block" id="form">
+    <h2>ご相談はこちらから</h2>
+    <p>内容も日にちも決まっていなくて大丈夫です。お返事は3日以内。お問い合わせは無料です。</p>
+    <form class="form" action="https://formspree.io/f/mrbybkoe" method="POST">
+      <div><label for="kind">ご用件</label><select id="kind" name="種別" required>
+        <option value="">選んでください</option>
+        <option>研修・講演・場づくりワークショップのご相談</option>
+        <option>たかしまーじゃんの講習・出前のご相談</option>
+        <option>チラ置きのこと</option>
+        <option>取材・執筆のご相談</option>
+        <option>そのほか</option>
+      </select></div>
+      <div><label for="name">お名前・団体名</label><input type="text" id="name" name="name" required></div>
+      <div><label for="email">メールアドレス</label><input type="email" id="email" name="email" required></div>
+      <div><label for="message">内容</label><textarea id="message" name="message" required placeholder="例：〇月ごろに公民館で、職員向けの研修を考えています。対象は○人くらいです。"></textarea></div>
+      <input type="hidden" name="_subject" value="全国版のサイトからのご依頼の相談">
+      <input type="hidden" name="_next" value="https://asoberu-otera-works.pages.dev/contact/thanks/">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+      <button type="submit">送る</button>
+    </form>
+  </div>
 </div>
-<div class="wrap"><div class="next"><a href="/contact/"><span>一言だけでも、どうぞ<small>内容も日にちも決まっていなくて大丈夫です</small></span><span>お問い合わせフォーム →</span></a></div></div>
+<a class="float-soudan" href="#form">まずは<b>相談する</b></a>
 </main>
-<section class="band" aria-label="まずは一言、どうぞ"><div class="wrap">
-  <h2>まずは一言、どうぞ</h2>
-  <p>全国版の公式LINEで、こーせんAIに、地域活動のことをいつでも聞けます（無料・1日10回まで）。次の会のお知らせも、ここからお送りします。</p>
-  <div class="btns"><a class="btn line" href="/line?from=zenkoku" target="_blank" rel="noopener">全国版の公式LINEを友だち追加</a></div>
-</div></section>
+<div class="section soft" id="sanka"><div class="wrap">
+  <div class="sec-head">
+    <span class="en">参加する</span>
+    <h2>遊べるお寺プロジェクトに参加する</h2>
+    <p>どこから始めても大丈夫です。</p>
+  </div>
+  <div class="join">
+    <a href="/manabu/#bukkyo"><span class="for">まず体感してみたい方向け</span><b>会に来てみる</b><span class="go" aria-hidden="true">→</span></a>
+    <a href="/manabu/#kouza"><span class="for">順番に学びたい方向け</span><b>学ぶ</b><span class="go" aria-hidden="true">→</span></a>
+    <a href="/dougu/"><span class="for">まず手を動かしたい方向け</span><b>自分の町で開く</b><span class="go" aria-hidden="true">→</span></a>
+    <a href="/ouen/"><span class="for">続けて応援したい方向け</span><b>応援する</b><span class="go" aria-hidden="true">→</span></a>
+  </div>
+</div></div>
+<div class="section" id="uketoru"><div class="wrap">
+  <div class="sec-head">
+    <span class="en">受け取る</span>
+    <h2>お知らせを受け取る</h2>
+    <p>無料です。いつでもやめられます。</p>
+  </div>
+  <div class="receive">
+    
+    <div><span class="for">読みものが好きな方へ</span><h3>Substack（メール）</h3><p>活動の話や、新しい道具のお知らせを、メールでお届けします。ラジオの回もここに届きます。</p><a class="btn primary" href="/substack?from=zenkoku" target="_blank" rel="noopener">メールで受け取る（無料）</a></div>
+  </div>
+</div></div>
 <footer class="site-footer"><div class="wrap">
-  <ul>
-    <li><a href="/dougu/">やり方と道具</a></li>
-    <li><a href="/machi/">各地の会</a></li>
-    <li><a href="/manabu/">学ぶ・相談</a></li>
-    <li><a href="/irai/">ご依頼</a></li>
-    <li><a href="/ouen/">応援・本</a></li>
-    <li><a href="/about/">こーせん</a></li>
-    <li><a href="/results/">実績</a></li>
-    <li><a href="/contact/">お問い合わせ</a></li>
-  </ul>
-  <ul>
-    <li><a href="https://kosen3.substack.com/" target="_blank" rel="noopener">Substack</a></li>
-    <li><a href="https://note.com/loyal_dill1011" target="_blank" rel="noopener">note</a></li>
-    <li><a href="https://www.youtube.com/@KosenCH" target="_blank" rel="noopener">YouTube</a></li>
-    <li><a href="https://asoberu-otera.pages.dev/">高島のサイト</a></li>
-  </ul>
+  <div class="fmap">
+    <div><b>遊べるお寺プロジェクト｜全国</b><ul>
+      <li><a href="/">トップ</a></li>
+      <li><a href="/#news">お知らせ</a></li>
+      <li><a href="/contact/">お問い合わせ</a></li>
+    </ul></div>
+    <div><b>遊べるお寺プロジェクトとは</b><ul>
+      <li><a href="/toha/">遊べるお寺プロジェクトとは</a></li>
+      <li><a href="/results/">実績</a></li>
+      <li><a href="/about/">こーせんについて</a></li>
+    </ul></div>
+    <div><b>取り組み</b><ul>
+      <li><a href="/dougu/"><small>自分の町で開く</small>やり方と道具</a></li>
+      <li><a href="/takashimahjong/">たかしまーじゃん</a></li>
+      <li><a href="/machi/">各地の会</a></li>
+      <li><a href="/machi/takashima/">高島の会の事例集</a></li>
+      <li><a href="/manabu/"><small>順番に学ぶ・聞いてみる</small>学ぶ・相談</a></li>
+      <li><a href="/irai/"><small>団体・施設の方へ</small>ご依頼</a></li>
+      <li><a href="/ouen/"><small>続けて応援したい方へ</small>応援する</a></li>
+    </ul></div>
+    <div><b>あなたの入口</b><ul>
+      <li><a href="/for/kojin/">自分の町で会を開きたい方へ</a></li>
+      <li><a href="/for/chiiki/">自治会・サロン・施設の方へ</a></li>
+      <li><a href="/for/otera/">お寺の方へ</a></li>
+      <li><a href="/for/gyosei/">行政・社協の方へ</a></li>
+      <li><a href="/for/bukkyo/">仏教に関心のある方へ</a></li>
+    </ul></div>
+    <div><b>発信・受け取る</b><ul>
+      
+      <li><a href="https://kosen3.substack.com/" target="_blank" rel="noopener">Substack</a></li>
+      <li><a href="https://note.com/loyal_dill1011" target="_blank" rel="noopener">note</a></li>
+      <li><a href="https://open.spotify.com/show/0341b4G5f3cORfWQrIJLD3" target="_blank" rel="noopener">ラジオ（Spotify）</a></li>
+      <li><a href="https://www.youtube.com/@KosenCH" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="https://www.instagram.com/asoberu_otera/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://asoberu-otera.pages.dev/">高島のサイト</a></li>
+    </ul></div>
+  </div>
   <p class="copy">© 2026 遊べるお寺プロジェクト</p>
 </div></footer>
+<script>
+/* 11/19 NOTの①：下に送ると、細い帯が画面の上に出る ／ ③：［参加する］で4つの入口の箱を開く
+   11/20：もとの帯の高さを .hdr-wrap に取っておき、帯が画面の外に出きってから細い帯を出す（前は帯が縮んでページが跳ね、上に戻されていた） */
+(function(){
+  var h = document.querySelector('.site-header'), w = document.querySelector('.hdr-wrap');
+  if (h && w) {
+    var fit = function(){ var st = h.classList.contains('is-stuck'); h.classList.remove('is-stuck'); w.style.minHeight = ''; w.style.minHeight = h.offsetHeight + 'px'; if (st) h.classList.add('is-stuck'); };
+    var on = function(){ var lim = w.offsetTop + w.offsetHeight; var st = h.classList.contains('is-stuck'); var nx = window.scrollY > lim; if (nx !== st) h.classList.toggle('is-stuck', nx); };
+    fit(); on();
+    window.addEventListener('scroll', on, { passive: true });
+    window.addEventListener('resize', function(){ fit(); on(); });
+    window.addEventListener('load', function(){ fit(); on(); });
+  }
+  var b = h && h.querySelector('.cta.sanka'), p = document.getElementById('sanka-panel');
+  if (!b || !p) return;
+  function shut(){ p.hidden = true; b.setAttribute('aria-expanded', 'false'); }
+  b.addEventListener('click', function(e){ e.preventDefault(); var open = p.hidden; p.hidden = !open; b.setAttribute('aria-expanded', open ? 'true' : 'false'); });
+  p.querySelector('.sp-close').addEventListener('click', function(){ shut(); b.focus(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !p.hidden) { shut(); b.focus(); } });
+  document.addEventListener('click', function(e){ if (!p.hidden && !p.contains(e.target) && e.target !== b) shut(); });
+})();
+</script>
 </body>
 </html>

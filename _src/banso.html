@@ -1,11 +1,14 @@
-<div class="page-head"><div class="wrap">
-  <p class="eyebrow"><a href="/dougu/">やり方と道具</a>｜AIの手引き</p>
-  <h1>伴走｜イベントができて、続いていくまで</h1>
+<div class="page-head with-photo"><div class="wrap">
+  <div>
+    <p class="eyebrow"><a href="/dougu/">やり方と道具</a>｜AIの手引き</p>
+    <h1>伴走｜イベントができて、続いていくまで</h1>
+    <p class="lead"><span class="nb">イベント・教室・地域の会を開く人のための、</span><span class="nb">AIの相棒です。</span></p>
+  </div>
+  <figure><img src="/images/request/kouza-work.jpg" alt="講座で、参加した方がパソコンで作業している様子" width="1200" height="900"></figure>
 </div></div>
 <div class="tool">
       <section class="wrap">
                 <div class="block">
-          <p class="lead"><span class="nb">イベント・教室・地域の会を開く人のための、</span><span class="nb">AIの相棒です。</span></p>
           <p>始めるところから、チラシ、記録、次の回まで付き合います。試作版を、無料で配っています。</p>
           <div class="cta"><a class="btn primary" href="#dl">無料でダウンロード</a></div>
         </div>
@@ -14,7 +17,7 @@
       <section class="wrap">
         <h2>こんなときに</h2>
         <div class="block">
-          <ul class="worries">
+          <ul class="worries qs">
             <li>新しく会を始めたいけれど、何から手をつければいいか分からない</li>
             <li>場所が見つからない。誰と一緒にやればいいか分からない</li>
             <li>AIにチラシを頼んだら、ごちゃごちゃしたものが返ってきた</li>
@@ -52,17 +55,17 @@
         <div class="block">
           <p>くわしくは、zipの中の README にあります。</p>
           <h3>Claude Code で使う</h3>
-          <ol>
-            <li>zipを開いて、<code>banso</code> フォルダを <code>.claude/skills</code> の中へ、フォルダごと入れる</li>
-            <li>新しいチャットを開く</li>
-            <li>「新しい回を始めたい」「チラシを作りたい」などと話しかける</li>
+          <ol class="flowfig plain" style="--n:3">
+            <li><span>zipを開いて、<code>banso</code> フォルダを <code>.claude/skills</code> の中へ、フォルダごと入れる</span></li>
+            <li><span>新しいチャットを開く</span></li>
+            <li><span>「新しい回を始めたい」「チラシを作りたい」などと話しかける</span></li>
           </ol>
           <h3>ChatGPT で使う</h3>
-          <ol>
-            <li>「プロジェクト」を新しく作る</li>
-            <li>プロジェクトの「ファイル」に <code>chatgpt/伴走.md</code> を入れる</li>
-            <li>「指示」の欄に、READMEにある1行を貼る</li>
-            <li>そのプロジェクトの中で、同じように話しかける</li>
+          <ol class="flowfig plain" style="--n:4">
+            <li><span>「プロジェクト」を新しく作る</span></li>
+            <li><span>プロジェクトの「ファイル」に <code>chatgpt/伴走.md</code> を入れる</span></li>
+            <li><span>「指示」の欄に、READMEにある1行を貼る</span></li>
+            <li><span>そのプロジェクトの中で、同じように話しかける</span></li>
           </ol>
           <p class="note-box">使うには、Claude Code（Anthropic の有料プラン）か、ChatGPT の「プロジェクト」の機能が要ります。ChatGPTでは、記録や場所の台帳は会話の中に表で出てきます。手元のメモなどに保存しておき、次に相談するときに貼ってください。</p>
         </div>
@@ -97,15 +100,14 @@
         <h2>新しい版のお知らせ</h2>
         <div class="block">
           <p>新しい版ができたら、メール（Substack）でお知らせします。たかしまーじゃんなど、ほかの配布物のお知らせも同じメールで届きます。いつでも、メールの下のリンクから解除できます。</p>
-          <div class="howto">
-            <b>登録のしかた</b>
+          <details class="fold"><summary>登録のしかた</summary><div class="howto">
             <ol>
               <li>下の欄にメールアドレスを入れて、オレンジのボタン（Subscribe）を押す</li>
               <li>英語の画面がいくつか出ます。いちばん下の灰色の文字（Skip for now／Maybe later）を押して進めてください</li>
               <li>「Please confirm your subscription」という英語のメールが届きます。オレンジのボタン（Confirm subscription）を押すと、登録が終わります</li>
             </ol>
-            <p>うまくいかないときは、公式LINEかメールでお知らせください。</p>
-          </div>
+            <p><!--line-->うまくいかないときは、公式LINEかメールでお知らせください。<!--else-->うまくいかないときは、<a href="/contact/">お問い合わせ</a>かメールでお知らせください。<!--/line--></p>
+          </div></details>
           <div class="substack-embed"><iframe src="https://kosen3.substack.com/embed" title="メールアドレスの登録" width="480" height="320" frameborder="0" scrolling="no"></iframe></div>
         </div>
       </section>
@@ -113,7 +115,7 @@
       <section class="wrap">
         <h2>質問・お問い合わせ</h2>
         <div class="block">
-          <p>使い方の質問は、上のフォームか、全国版の公式LINE、メール（<a href="mailto:hoo263930@gmail.com">hoo263930@gmail.com</a>）でどうぞ。</p>
+          <p>使い方の質問は、上のフォームか、<!--line-->全国版の公式LINE<!--else--><a href="/contact/">お問い合わせ</a><!--/line-->、メール（<a href="mailto:hoo263930@gmail.com">hoo263930@gmail.com</a>）でどうぞ。</p>
           <p>チラシづくりのやり方のご相談は、<a href="/manabu/#soudan">個別相談（オンライン1時間3,000円）</a>でお受けしています。</p>
           <p class="note-box">作った人：遊べるお寺プロジェクト　こーせん（久我光聖）。滋賀県高島市で、健康麻雀・写経会・チラシ作り講座などをやっているお坊さんです。自分の会を開いて、チラシを作り、記録をつけて、次の回を直す中で、この手引きができました。→ <a href="/about/">やっている人</a></p>
         </div>

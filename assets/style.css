@@ -47,10 +47,14 @@ h1,h2,h3{ text-wrap:balance; }
 .nav a{ color:var(--ink); text-decoration:none; font-size:14px; font-weight:600; padding:7px 10px; border-radius:6px; white-space:nowrap; }
 .nav a:hover, .nav a[aria-current="page"]{ background:var(--accent-soft); color:var(--accent); }
 .nav a.cta{ background:var(--line-green); color:#fff; margin-left:6px; }
+.nav a.cta.contact{ background:var(--accent); color:var(--on-accent); } /* 全国版LINEが出るまでの「お問い合わせ」（11/19・重いの188） */
+/* 右のボタン2つ（11/19・重いの192：NOTの［お問い合わせ］［参加する］の形） */
+.nav a.cta.dark{ background:var(--ink); color:#fff; }
+.nav a.cta.sanka{ background:var(--accent); color:var(--on-accent); margin-left:4px; }
 @media (max-width:760px){
-  .nav{ width:100%; display:grid; grid-template-columns:repeat(3,1fr); gap:4px; }
-  .nav a{ text-align:center; font-size:13px; padding:7px 2px; background:var(--bg-soft); }
-  .nav a.cta{ grid-column:1 / -1; margin-left:0; }
+  .nav{ width:100%; display:grid; grid-template-columns:repeat(6,1fr); gap:4px; }
+  .nav a{ grid-column:span 2; text-align:center; font-size:13px; padding:7px 2px; background:var(--bg-soft); }
+  .nav a.cta, .nav a.cta.sanka{ grid-column:span 3; margin-left:0; }
 }
 
 /* 最初の画面 */
@@ -282,3 +286,48 @@ table.price td b{ font-size:17px; font-variant-numeric:tabular-nums; }
 .tool .howto{ background:var(--bg-soft); border-radius:8px; padding:14px 18px; font-size:15px; margin-bottom:12px; }
 .tool .substack-embed iframe{ max-width:100%; }
 @media (max-width:560px){ .tool .book.with-cover{ grid-template-columns:1fr; } .tool .book .cover{ max-width:180px; } }
+
+/* ===== 11/19・重いの192：NOTの構成で組み直したトップの部品（見た目は今のまま） ===== */
+/* だれへ */
+.whom h2{ font-size:clamp(22px,3.2vw,30px); }
+.whom .lead{ color:var(--ink); max-width:720px; margin:14px 0 0; }
+.whom .btns{ margin-top:22px; }
+/* 対象ごとの入口5つ */
+.entries{ display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:12px; margin-top:34px; }
+.entry{ display:flex; flex-direction:column; gap:6px; text-decoration:none; color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:var(--bg); }
+a.entry:hover{ border-color:var(--accent); }
+.entry .who{ font-size:15px; font-weight:800; line-height:1.5; }
+.entry p{ margin:0; color:var(--sub); font-size:14px; line-height:1.7; }
+.entry .go{ margin-top:auto; padding-top:4px; font-size:13px; font-weight:700; color:var(--accent); }
+/* 2つの取り組み */
+.actions{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.action{ background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:24px 24px 18px; display:flex; flex-direction:column; gap:8px; min-width:0; }
+.action .lbl{ font-size:12px; font-weight:700; letter-spacing:.12em; color:var(--accent); }
+.action h3{ margin:0; font-size:21px; line-height:1.55; }
+.action .lead{ margin:0; color:var(--sub); font-size:15px; }
+.subs{ list-style:none; margin:8px 0 0; padding:0; border-top:1px solid var(--line); }
+.subs li{ margin:0; border-bottom:1px solid var(--line); }
+.subs a{ display:grid; grid-template-columns:1fr auto; gap:2px 14px; align-items:center; padding:12px 2px; text-decoration:none; color:var(--ink); }
+.subs b{ font-size:16px; }
+.subs small{ grid-column:1; color:var(--sub); font-size:14px; line-height:1.7; }
+.subs .go{ grid-row:1 / span 2; grid-column:2; color:var(--accent); font-weight:700; font-size:14px; }
+@media (max-width:760px){ .actions{ grid-template-columns:1fr; } .action{ padding:20px 18px 14px; } }
+/* 参加する（関わり方の4つの段） */
+.join{ display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; }
+.join a{ display:flex; flex-direction:column; gap:6px; text-decoration:none; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:20px; }
+.join a:hover{ border-color:var(--accent); }
+.join .for{ font-size:13px; font-weight:700; color:var(--accent); }
+.join h3{ margin:0; font-size:19px; line-height:1.5; }
+.join p{ margin:0; color:var(--sub); font-size:14px; line-height:1.75; }
+.join .go{ margin-top:auto; padding-top:4px; font-size:13px; font-weight:700; color:var(--accent); }
+/* 受け取る */
+.receive{ display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; max-width:880px; }
+.receive > div{ background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:22px; display:flex; flex-direction:column; gap:8px; }
+.receive .for{ font-size:13px; font-weight:700; color:var(--accent); }
+.receive h3{ margin:0; font-size:20px; line-height:1.5; }
+.receive p{ margin:0 0 6px; color:var(--sub); font-size:15px; }
+.receive .btn{ margin-top:auto; }
+/* フッターの地図 */
+.fmap{ display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:20px 24px; }
+.fmap b{ display:block; color:var(--ink); font-size:13px; margin-bottom:6px; }
+.site-footer .fmap ul{ display:grid; gap:2px; }

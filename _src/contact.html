@@ -7,9 +7,16 @@
 <div class="wrap">
   <div class="block">
     <form class="form" action="https://formspree.io/f/mrbybkoe" method="POST">
+      <div><label for="kind">ご用件</label><select id="kind" name="種別" required>
+        <option value="">選んでください</option>
+        <option>研修・講演・場づくりワークショップのご相談</option>
+        <option>たかしまーじゃんの講習・出前のご相談</option>
+        <option>チラ置きのこと</option>
+        <option>取材・執筆のご相談</option>
+        <option>そのほか</option>
+      </select></div>
       <div><label for="name">お名前・団体名</label><input type="text" id="name" name="name" required></div>
       <div><label for="email">メールアドレス</label><input type="email" id="email" name="email" required></div>
-      <div><label for="subject">件名</label><input type="text" id="subject" name="subject" placeholder="例：講習について"></div>
       <div><label for="message">内容</label><textarea id="message" name="message" required placeholder="例：〇月ごろに公民館で、職員向けの研修を考えています。対象は○人くらいです。"></textarea></div>
       <input type="hidden" name="_subject" value="全国版のサイトからのお問い合わせ">
       <input type="hidden" name="_next" value="https://asoberu-otera-works.pages.dev/contact/thanks/">
