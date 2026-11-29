@@ -674,3 +674,14 @@ main:has(#torikumi) .hero .grid::after{ width:160px; height:200px; right:-22px; 
   .hero .grid::after{ right:max(-14px, calc(9px + (100% - 100vw) / 2)); }
   main:has(#torikumi) .hero .grid::after{ right:max(-22px, calc(9px + (100% - 100vw) / 2)); }
 }
+
+/* ===== 11/29 ロゴの白い箱の上が切れて見えるのを直した（本人「ここも上が見切れてるの直して」・チャット＝11/28夜・「11/28 外出用③」から渡された、絵と雲のチャット（Fable））=====
+   前：箱は、上からぶら下がる形（上の線なし・上の角が四角）。でも、その上に「全国｜高島」の帯があるので、空の途中で切れて見えていた。
+   今：上にも線と丸みをつけて、閉じた箱にした。箱の外の大きさと場所は前と同じ（上の線の3pxぶん、中の空きを減らした）＝パソコンでは、メニュー・雲・下の箱は動かない。
+   スマホだけ、右上の「全国｜高島」と近すぎるので、箱を7px下げた（その下も7px下がる）。
+   下に送ったときの細い帯（.is-stuck）は、画面の上の端からぶら下がる形のまま（変えていない）。
+   この段を消せば、前の形に戻る。 */
+.site-header:not(.is-stuck) .logo{ border-top:3px solid var(--ink); border-radius:34px; padding-top:13px; padding-bottom:12px; }
+@media (max-width:760px){
+  .site-header:not(.is-stuck) .logo{ border-radius:28px; padding-top:11px; padding-bottom:10px; margin-top:4px; }
+}
