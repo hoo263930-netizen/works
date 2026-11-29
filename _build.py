@@ -94,7 +94,7 @@ def uketoru_section():
 CRUMB_PARENT = {
     "takashimahjong": ("やり方と道具", "/dougu/"), "banso": ("やり方と道具", "/dougu/"),
     "jirei": ("各地の会", "/machi/"), "about": ("遊べるお寺とは", "/toha/"), "results": ("ご依頼", "/irai/"),
-    "contact": ("ご依頼", "/irai/"), "thanks": ("お問い合わせ", "/contact/"),
+    "contact": ("ご依頼", "/irai/"), "thanks": ("お問い合わせ", "/contact/"), "tokushoho": ("お店・応援", "/ouen/"),
     "for_kojin": ("あなたの入口", "/#iriguchi"), "for_chiiki": ("あなたの入口", "/#iriguchi"), "for_otera": ("あなたの入口", "/#iriguchi"),
     "for_gyosei": ("あなたの入口", "/#iriguchi"), "for_bukkyo": ("あなたの入口", "/#iriguchi"),
 }
@@ -177,6 +177,11 @@ PAGES = [
     ("contact", "contact/index.html", "お問い合わせ",
      "遊べるお寺プロジェクト｜全国へのお問い合わせ。研修・講演・講習などのご依頼はこちらから。", "irai/", None),
     ("thanks", "contact/thanks/index.html", "送信しました", "お問い合わせを受け付けました。", "irai/", None),
+    # 11/29 売り手の表記と、個人情報の扱い（重いの257）。どのページのフッターからも行ける
+    ("tokushoho", "tokushoho/index.html", "特定商取引法に基づく表記",
+     "このサイトから直接お申し込みいただく、個人の方向けの相談・講習についての、売り手・お支払い・キャンセルの表記です。", "ouen/", None),
+    ("privacy", "privacy/index.html", "個人情報の扱い",
+     "このサイトでお預かりするお名前・メールアドレスなどを、どう扱うか。", "", None),
     ("notfound", "404.html", "ページが見つかりません", "ページが見つかりませんでした。", "", None),
 ]
 
@@ -290,6 +295,8 @@ def footer():
       <li><a href="/">トップ</a></li>
       <li><a href="/#news">お知らせ</a></li>
       <li><a href="/contact/">お問い合わせ</a></li>
+      <li><a href="/tokushoho/">特定商取引法に基づく表記</a></li>
+      <li><a href="/privacy/">個人情報の扱い</a></li>
     </ul></div>
     <div><b>遊べるお寺プロジェクトとは</b><ul>
       <li><a href="/toha/">遊べるお寺プロジェクトとは</a></li>

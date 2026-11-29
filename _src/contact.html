@@ -23,7 +23,21 @@
       <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
       <button type="submit">送る</button>
     </form>
-    <p class="note">メール（<a href="mailto:hoo263930@gmail.com">hoo263930@gmail.com</a>）でも受け付けています。個人の方の個別相談は、<a href="/manabu/#soudan">相談のページ</a>からお申し込みください。高島の会のお問い合わせは、<a href="{{TAKASHIMA}}contact/">高島のサイト</a>へ。</p>
+    <p class="note">メール（<a href="mailto:hoo263930@gmail.com">hoo263930@gmail.com</a>）でも受け付けています。個人の方の個別相談は、<a href="/manabu/#soudan">相談のページ</a>からお申し込みください。高島の会のお問い合わせは、<a href="{{TAKASHIMA}}contact/">高島のサイト</a>へ。お送りいただいた内容の扱いは、<a href="/privacy/">個人情報の扱い</a>に書いています。</p>
   </div>
 </div>
 <div style="height:48px"></div>
+<script>
+/* お問い合わせのフォーム（11/29）：送ったあと、このサイトのお礼のページへ移る（前は Formspree の画面が出ていた）。
+   うまく送れないときと、スクリプトが動かないときは、前と同じふつうの送り方になる */
+document.querySelectorAll('form.form[action*="formspree.io"]').forEach(function(f){
+  f.addEventListener("submit", function(e){
+    e.preventDefault();
+    var b = f.querySelector('button[type="submit"]'), t = b.textContent;
+    b.disabled = true; b.textContent = "送っています…";
+    fetch(f.action, {method:"POST", body:new FormData(f), headers:{"Accept":"application/json"}})
+      .then(function(r){ if(!r.ok) throw r; f.reset(); b.disabled = false; b.textContent = t; location.href = "/contact/thanks/"; })
+      .catch(function(){ b.disabled = false; b.textContent = t; HTMLFormElement.prototype.submit.call(f); });
+  });
+});
+</script>
