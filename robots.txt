@@ -2,3 +2,4 @@
 User-agent: *
 Allow: /
 Disallow: /_src/
+Sitemap: https://asoberu-otera-works.pages.dev/sitemap.xml

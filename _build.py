@@ -10,7 +10,7 @@
 #   [[本人が書く：○○]]       本人が書く欄
 #   <!--draft--> … <!--/draft-->  手元でだけ出すかたまり（--public では消える）
 #   {{LINE}} {{SUBSTACK}} {{SHOP}} など  住所。下の LINKS で1か所にまとめてある
-import os, re, sys
+import json, os, re, sys
 
 SITE = "https://asoberu-otera-works.pages.dev"
 TAKASHIMA = "https://asoberu-otera.pages.dev/"
@@ -287,6 +287,42 @@ SCRIPT = """<script>
 """
 
 
+# 見た数を数える（11/29・重いの257）。数だけ。だれが見たかは残さない。送り先は functions/pv.js
+# 本番の住所のときだけ送る（手元・下見の住所では送らない）。自分の分を数えたくないときは、そのブラウザで1回 /?nopv=1 を開く（/?nopv=0 で戻す）
+PV_SCRIPT = r"""<script>
+/* 11/29 見た数を数える：このページの住所と、サイトに着いた最初の1ページのときだけ「どこから来たか」の種類を /pv へ送る。数だけで、だれが見たかは残さない */
+(function(){
+  try {
+    if (location.hostname !== "__HOST__" || !navigator.sendBeacon) return;
+    try {
+      var m = location.search.match(/[?&]nopv=([01])/);
+      if (m) { if (m[1] === "1") localStorage.setItem("nopv", "1"); else localStorage.removeItem("nopv"); }
+      if (localStorage.getItem("nopv")) return;
+    } catch (e) {}
+    var first = false, src = "";
+    try { if (!sessionStorage.getItem("pv")) { first = true; sessionStorage.setItem("pv", "1"); } } catch (e) {}
+    if (first) {
+      var h = "";
+      try { h = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
+      src = !h ? "direct" : h === location.hostname ? "" :
+        /(^|\.)(google|bing|yahoo|duckduckgo)\./.test(h) ? "search" :
+        /(^|\.)(x\.com|t\.co|twitter\.com)$/.test(h) ? "x" :
+        /(^|\.)threads\.(net|com)$/.test(h) ? "threads" :
+        /(^|\.)instagram\.com$/.test(h) ? "insta" :
+        /(^|\.)(facebook\.com|fb\.com|fb\.me)$/.test(h) ? "facebook" :
+        /(^|\.)note\.com$/.test(h) ? "note" :
+        /(^|\.)substack\.com$/.test(h) ? "substack" :
+        /(^|\.)(youtube\.com|youtu\.be)$/.test(h) ? "youtube" :
+        /(^|\.)(line\.me|lin\.ee)$/.test(h) ? "line" :
+        h === "asoberu-otera.pages.dev" ? "takashima" : "other";
+    }
+    navigator.sendBeacon("/pv?p=" + encodeURIComponent(location.pathname) + (src ? "&s=" + src : ""));
+  } catch (e) {}
+})();
+</script>
+""".replace("__HOST__", SITE.split("//")[1])
+
+
 def footer():
     entries = "\n".join(f'      <li><a href="/{h}">{l}</a></li>' for h, l in ENTRIES)
     return f"""<footer class="site-footer"><div class="wrap">
@@ -327,7 +363,7 @@ def footer():
   </div>
   <p class="copy">© 2026 遊べるお寺プロジェクト</p>
 </div></footer>
-""" + SCRIPT + """</body>
+""" + SCRIPT + PV_SCRIPT + """</body>
 </html>
 """
 
@@ -380,6 +416,17 @@ def main():
     for p, html in outs:
         os.makedirs(os.path.dirname(p), exist_ok=True)
         open(p, "w", encoding="utf-8", newline="\n").write(html)
+    # 11/29：検索向けのページの一覧（sitemap.xml）と、見た数を数える口（functions/pv.js）が知っているページの一覧を、PAGES から作る
+    paths = ["/" + ("" if out == "index.html" else out.replace("index.html", "")) for src, out, *_ in PAGES if src not in ("thanks", "notfound")]
+    sm = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+          + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in paths) + "</urlset>\n")
+    open(os.path.join(root, "sitemap.xml"), "w", encoding="utf-8", newline="\n").write(sm)
+    open(os.path.join(root, "functions", "pv-pages.js"), "w", encoding="utf-8", newline="\n").write(
+        "// _build.py が作る（手で直さない）。見た数を数えるページの一覧\nexport const PAGES = "
+        + json.dumps(paths + ["/contact/thanks/"], ensure_ascii=False) + ";\n"
+        + "// ページの名前（/pv/count の表に出す）\nexport const NAMES = "
+        + json.dumps({"/" + ("" if out == "index.html" else out.replace("index.html", "")): ("トップ" if src == "index" else title.split("｜")[0])
+                      for src, out, title, *_ in PAGES if src != "notfound"}, ensure_ascii=False) + ";\n")
     print(f"{len(outs)}ページを書き出しました（札 {len(left)} 個）")
 
 

@@ -1,0 +1,4 @@
+// _build.py が作る（手で直さない）。見た数を数えるページの一覧
+export const PAGES = ["/", "/dougu/", "/takashimahjong/", "/dougu/banso/", "/machi/", "/machi/takashima/", "/manabu/", "/irai/", "/results/", "/ouen/", "/about/", "/toha/", "/for/kojin/", "/for/chiiki/", "/for/otera/", "/for/gyosei/", "/for/bukkyo/", "/contact/", "/tokushoho/", "/privacy/", "/contact/thanks/"];
+// ページの名前（/pv/count の表に出す）
+export const NAMES = {"/": "トップ", "/dougu/": "やり方と道具", "/takashimahjong/": "たかしまーじゃん", "/dougu/banso/": "伴走", "/machi/": "各地の会", "/machi/takashima/": "高島の会の事例集", "/manabu/": "学ぶ・相談する", "/irai/": "ご依頼（団体・施設の方へ）", "/results/": "実績", "/ouen/": "お店・応援", "/about/": "こーせんについて", "/toha/": "遊べるお寺プロジェクトとは", "/for/kojin/": "自分の町で会を開きたい方へ", "/for/chiiki/": "自治会・サロン・施設の方へ", "/for/otera/": "お寺の方へ", "/for/gyosei/": "行政・社協の方へ", "/for/bukkyo/": "仏教に関心のある方へ", "/contact/": "お問い合わせ", "/contact/thanks/": "送信しました", "/tokushoho/": "特定商取引法に基づく表記", "/privacy/": "個人情報の扱い"};

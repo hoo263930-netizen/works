@@ -206,5 +206,36 @@
   document.addEventListener('click', function(e){ if (!p.hidden && !p.contains(e.target) && e.target !== b) shut(); });
 })();
 </script>
+<script>
+/* 11/29 見た数を数える：このページの住所と、サイトに着いた最初の1ページのときだけ「どこから来たか」の種類を /pv へ送る。数だけで、だれが見たかは残さない */
+(function(){
+  try {
+    if (location.hostname !== "asoberu-otera-works.pages.dev" || !navigator.sendBeacon) return;
+    try {
+      var m = location.search.match(/[?&]nopv=([01])/);
+      if (m) { if (m[1] === "1") localStorage.setItem("nopv", "1"); else localStorage.removeItem("nopv"); }
+      if (localStorage.getItem("nopv")) return;
+    } catch (e) {}
+    var first = false, src = "";
+    try { if (!sessionStorage.getItem("pv")) { first = true; sessionStorage.setItem("pv", "1"); } } catch (e) {}
+    if (first) {
+      var h = "";
+      try { h = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
+      src = !h ? "direct" : h === location.hostname ? "" :
+        /(^|\.)(google|bing|yahoo|duckduckgo)\./.test(h) ? "search" :
+        /(^|\.)(x\.com|t\.co|twitter\.com)$/.test(h) ? "x" :
+        /(^|\.)threads\.(net|com)$/.test(h) ? "threads" :
+        /(^|\.)instagram\.com$/.test(h) ? "insta" :
+        /(^|\.)(facebook\.com|fb\.com|fb\.me)$/.test(h) ? "facebook" :
+        /(^|\.)note\.com$/.test(h) ? "note" :
+        /(^|\.)substack\.com$/.test(h) ? "substack" :
+        /(^|\.)(youtube\.com|youtu\.be)$/.test(h) ? "youtube" :
+        /(^|\.)(line\.me|lin\.ee)$/.test(h) ? "line" :
+        h === "asoberu-otera.pages.dev" ? "takashima" : "other";
+    }
+    navigator.sendBeacon("/pv?p=" + encodeURIComponent(location.pathname) + (src ? "&s=" + src : ""));
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
