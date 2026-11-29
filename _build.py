@@ -28,6 +28,7 @@ LINKS = {
     "LINE": "/line?from=zenkoku",                # 全国版の公式LINE（回数を数えてから lin.ee/Z4hBJBe へ）
     "SUBSTACK": "/substack?from=zenkoku",         # Substackの登録（回数を数えてから）
     "TAKASHIMA": TAKASHIMA,                       # 高島のサイト（今のHP）
+    "BRAIN_BANSO": "/brain/banso?from=zenkoku",   # 伴走の売る版1.0（Brain・1,980円・2026年11月29日に公開）。回数を数えてから、Brainの商品ページへ（functions/brain/[name].js）
     "SHOP": "",                                   # STORESの住所（お店を開けたら入れる。空のあいだはボタンが「準備中」）
     "SHOP_LINE": "",                              # STORESの「公式LINEの導入スキル」のアイテムの住所（11/19・売り始めたら入れる。空のあいだは「準備中」）
     "FORM_SOUDAN": "https://forms.gle/dgeZapgDKke5YiAk6",   # 個別相談のフォーム
