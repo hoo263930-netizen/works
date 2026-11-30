@@ -148,7 +148,7 @@ PAGES = [
     ("takashimahjong", "takashimahjong/index.html", "たかしまーじゃん",
      "牌だけあればOK。3〜5人で遊べる、新しい麻雀。ルール資料とハンドブックは無料・登録なし。", "dougu/", "hiraita"),
     ("banso", "dougu/banso/index.html", "伴走｜イベントができて、続いていくまで",
-     "地域の会・教室・イベントを開く人のための、AIの手引き。試作版を無料で配っています。", "dougu/", "hiraita"),
+     "地域の会・教室・イベントを開く人のための、AIの手引き。始める・チラシ・記録・相談の4つの場面で付き合います。", "dougu/", "hiraita"),
     ("machi", "machi/index.html", "各地の会",
      "やり方はここに置き、会はそれぞれの町で開きます。会費はありません。名のるのは開いた方です。", "machi/", "hiraita"),
     ("jirei", "machi/takashima/index.html", "高島の会の事例集",
