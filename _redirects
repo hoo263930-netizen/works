@@ -1,6 +1,50 @@
+# ⭐ 2026年12月8日夜（重いの299の続き・流れの1枚の6.の5）：全国版を「高島へ送る形」にした
+#   もと＝司令塔の 45_HP/案_HPを1つに_流れの1枚（2026年12月8日）.md の3.と6.の5（こーせん「全部★で」→ 高島のサイトを出して「進めて」）。
+#   全国版のページは消していない（ファイルはそのまま）。開くと、高島の同じ中身へ移る（301）。
+#   戻すとき＝このコミットを revert すれば、すぐ今までの全国版に戻る。
+#   短いリンク（/line・/s/…・/brain/…・/takashimahjong/dl/…）は functions のほうで、数を数えてから高島へ送る（ここの決まりは functions には効かない）。
+#   数を読む口（/pv/count・/haifu/count）も functions なので、今までどおり開く。
+#   ⚠️ 上から順に見て、最初に合ったものを使う。1つずつのページを先に、いちばん下に「ほかは全部、高島の同じ住所へ」
+
+# 中身が高島で別の名前のページ（3.の表）
+/toha                https://asoberu-otera.pages.dev/project/             301
+/toha/               https://asoberu-otera.pages.dev/project/             301
+/irai                https://asoberu-otera.pages.dev/request              301
+/irai/               https://asoberu-otera.pages.dev/request              301
+/service             https://asoberu-otera.pages.dev/request              301
+/service/            https://asoberu-otera.pages.dev/request              301
+/for/gyosei          https://asoberu-otera.pages.dev/request              301
+/for/gyosei/         https://asoberu-otera.pages.dev/request              301
+/for/chiiki          https://asoberu-otera.pages.dev/request              301
+/for/chiiki/         https://asoberu-otera.pages.dev/request              301
+/for/otera           https://asoberu-otera.pages.dev/request              301
+/for/otera/          https://asoberu-otera.pages.dev/request              301
+/for/kojin           https://asoberu-otera.pages.dev/dougu/               301
+/for/kojin/          https://asoberu-otera.pages.dev/dougu/               301
+/for/bukkyo          https://asoberu-otera.pages.dev/online/              301
+/for/bukkyo/         https://asoberu-otera.pages.dev/online/              301
+/for                 https://asoberu-otera.pages.dev/request              301
+/for/                https://asoberu-otera.pages.dev/request              301
+/manabu              https://asoberu-otera.pages.dev/contact/#soudan      301
+/manabu/             https://asoberu-otera.pages.dev/contact/#soudan      301
+/machi               https://asoberu-otera.pages.dev/dougu/               301
+/machi/              https://asoberu-otera.pages.dev/dougu/               301
+/machi/takashima     https://asoberu-otera.pages.dev/results/             301
+/machi/takashima/    https://asoberu-otera.pages.dev/results/             301
+/haifu               https://asoberu-otera.pages.dev/dougu/               301
+/haifu/              https://asoberu-otera.pages.dev/dougu/               301
+/haifu/banso         https://asoberu-otera.pages.dev/dougu/banso/         301
+/haifu/banso/        https://asoberu-otera.pages.dev/dougu/banso/         301
+/contact/thanks      https://asoberu-otera.pages.dev/contact/             301
+/contact/thanks/     https://asoberu-otera.pages.dev/contact/             301
+
+# ↓ ここから下は前からの決まり（2026年11月6日・12月1日）
 # 組み立ての材料は公開しない（2026年11月6日）
-/_src/*  /  302
-/_build.py  /  302
+/_src/*  https://asoberu-otera.pages.dev/  302
+/_build.py  https://asoberu-otera.pages.dev/  302
 # 伴走の試作版0.9の zip は、2026年11月30日で配布を終えた（12/1に外した・重いタスク194）。前の住所も今の住所も、伴走のページの配布の段へ
-/haifu/banso/banso-0.9.zip  /dougu/banso/#dl  301
-/dougu/banso/banso-0.9.zip  /dougu/banso/#dl  301
+/haifu/banso/banso-0.9.zip  https://asoberu-otera.pages.dev/dougu/banso/#dl  301
+/dougu/banso/banso-0.9.zip  https://asoberu-otera.pages.dev/dougu/banso/#dl  301
+
+# ほかは全部、高島の同じ住所へ（トップ・こーせんについて・地域の道具・伴走・たかしまーじゃん・実績・お店・応援・お問い合わせ・特商法・個人情報・画像など）
+/*                   https://asoberu-otera.pages.dev/:splat               301

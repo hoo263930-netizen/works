@@ -10,6 +10,6 @@ const TO = {
 
 export function onRequest(ctx) {
   const { name } = ctx.params;
-  if (!Object.hasOwn(TO, name)) return Response.redirect(new URL("/ouen/", ctx.request.url).toString(), 302); // 知らない名前は数えずに、お店のページへ
+  if (!Object.hasOwn(TO, name)) return Response.redirect("https://asoberu-otera.pages.dev/ouen/", 302); // 知らない名前は数えずに、お店のページへ（2026年12月8日夜から、高島の応援・お店のページ）
   return go(ctx, `brain-${name}`, () => TO[name]);
 }
